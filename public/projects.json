@@ -1,0 +1,148 @@
+{
+  "showreel": {
+    "title": "Umar Abdullah — Showreel 2026",
+    "year": "2026",
+    "duration": "01:08",
+    "format": "16:9 · 24fps",
+    "poster": "/images/showreel-poster.jpg",
+    "videoUrl": "",
+    "summary": "Selected highlights combining beat-synced cuts, kinetic motion graphics, speed-ramped storytelling, and cinema-inspired sound design. Drop your YouTube, Vimeo, or Instagram URL into videoUrl inside public/projects.json to play it live.",
+    "tools": [
+      "Premiere Pro 2026",
+      "After Effects 2026",
+      "Sound Design",
+      "Color Grading"
+    ],
+    "highlights": [
+      "Frame-accurate rhythm editing locked to percussive transients",
+      "3D camera motion graphics, clean callouts, and match-cut transitions",
+      "Custom foley, risers, and subtle sub-bass impact design via Epidemic Sound & Mirelo Studio"
+    ]
+  },
+  "projects": [
+    {
+      "id": "24fps-motion-graphics",
+      "title": "24FPS Motion Graphics Showcase",
+      "category": "motion-graphics",
+      "categoryLabel": "Motion Graphics",
+      "year": "2026",
+      "duration": "00:23",
+      "format": "16:9 · 24fps",
+      "client": "MAAC 24fps Showcase",
+      "role": "Video Editor & Motion Graphics Artist",
+      "thumbnail": "https://img.youtube.com/vi/qSDiVCStyek/maxresdefault.jpg",
+      "videoUrl": "https://youtu.be/qSDiVCStyek",
+      "youtubeId": "qSDiVCStyek",
+      "summary": "Kinetic motion graphics piece built for the MAAC 24fps showcase, featuring custom sound design, tight pacing, and crisp visual hierarchy.",
+      "tools": [
+        "Premiere Pro 2026",
+        "After Effects 2026",
+        "Sound Design",
+        "3D Camera Rig"
+      ],
+      "highlights": [
+        "Custom sound design and SFX layering synced tightly to visual beats",
+        "Kinetic typography and motion hierarchy built for immediate viewer retention",
+        "Clean, minimalist white color palette with crisp visual contrast and seamless transitions"
+      ],
+      "featured": true
+    },
+    {
+      "id": "sacred-life-of-monks",
+      "title": "The Sacred Life of Monks",
+      "category": "short-form",
+      "categoryLabel": "Short-Form",
+      "year": "2026",
+      "duration": "00:14",
+      "format": "16:9 · 24fps",
+      "client": "Short-Form Storytelling Edit",
+      "role": "Video Editor & Sound Designer",
+      "thumbnail": "https://img.youtube.com/vi/OJqkN3Cm9tc/maxresdefault.jpg",
+      "videoUrl": "/videos/sacred-life-of-monks.mp4",
+      "summary": "Atmospheric short-form documentary edit exploring the stillness, ritual, and quiet discipline of monastic life through deliberate pacing and layered sound design.",
+      "tools": [
+        "Premiere Pro 2026",
+        "After Effects 2026",
+        "Sound Design"
+      ],
+      "highlights": [
+        "Deliberate, rhythmic pacing tailored to hold viewer attention without relying on frantic cuts",
+        "Atmospheric sound design and ambient SFX layering for an immersive viewing experience",
+        "Clean, cohesive color grading and subtle typography built for short-form storytelling"
+      ],
+      "featured": true
+    },
+    {
+      "id": "blinkit-motion-ad",
+      "title": "Blinkit — Quick-Commerce Motion Ad \"Concept\"",
+      "category": "motion-graphics",
+      "categoryLabel": "Motion Graphics",
+      "year": "2026",
+      "duration": "00:06",
+      "format": "16:9 · 24fps",
+      "client": "Quick-Commerce Concept Ad",
+      "role": "Motion Graphics & Sound Design",
+      "thumbnail": "/thumbnails/blinkit.png",
+      "videoUrl": "/videos/blinkit.mp4",
+      "summary": "A 6-second motion graphics concept ad for Blinkit, built around crisp kinetic typography, a fast-scrolling UI product carousel, and punchy sound design. Designed to capture the speed and simplicity of instant grocery delivery within a tight runtime.",
+      "tools": [
+        "Adobe After Effects 2026",
+        "Adobe Premiere Pro 2026"
+      ],
+      "highlights": [
+        "Crisp kinetic typography paced for maximum visual impact in a 6-second runtime",
+        "Fast-scrolling UI product carousel emphasizing the speed of instant grocery delivery",
+        "Punchy, tightly synced sound design driving every transition and beat"
+      ],
+      "featured": true
+    },
+    {
+      "id": "visual-montage",
+      "title": "Visual Montage",
+      "category": "short-form",
+      "categoryLabel": "Short-Form",
+      "year": "2026",
+      "duration": "00:13",
+      "format": "16:9 · 24fps",
+      "client": "Short-Form Visual Montage",
+      "role": "Video Editing, Compositing & AI Visual Direction",
+      "thumbnail": "/thumbnails/visual%20montage.png",
+      "videoUrl": "/videos/visual%20story.mp4",
+      "summary": "A 13-second mood-driven visual montage combining AI-generated imagery with manga-style panel layouts, brush-stroke split-screen transitions, and a stark red, black, and white color palette. Paced to build tension into the final close-up with sharp compositing and atmospheric flow.",
+      "tools": [
+        "Adobe After Effects",
+        "Adobe Premiere Pro"
+      ],
+      "highlights": [
+        "Manga-style panel layouts paired with brush-stroke split-screen transitions",
+        "Stark red, black, and white color palette tying together AI-generated imagery",
+        "Tension-building pacing leading into the final close-up with sharp compositing"
+      ],
+      "featured": true
+    },
+    {
+      "id": "john-wick-neo-noir-edit",
+      "title": "John Wick — Neo-Noir Action Edit",
+      "category": "short-form",
+      "categoryLabel": "Short-Form",
+      "year": "2026",
+      "duration": "01:00",
+      "format": "16:9 · 24fps",
+      "client": "Film & Action Edit",
+      "role": "Video Editing, Color Grading & Sound Design",
+      "thumbnail": "/thumbnails/johnwick.jpg",
+      "videoUrl": "/videos/john-wick.mp4",
+      "summary": "A high-impact action edit blending footage from John Wick and John Wick: Chapter 4 around a tight neo-noir color palette—crushed blacks, deep teal, cyan, and heated amber. Driven by punchy fight-scene sound design, rhythmic pacing, and clean typography built for maximum replay value.",
+      "tools": [
+        "Adobe Premiere Pro 2026",
+        "Adobe After Effects 2026"
+      ],
+      "highlights": [
+        "Neo-noir color palette balancing crushed blacks, deep teal/cyan, and warm amber accents",
+        "Tightly synced fight-scene sound design amplifying every hit, transition, and beat",
+        "Rhythmic pacing and clean, high-contrast captions tailored for short-form action storytelling"
+      ],
+      "featured": true
+    }
+  ]
+}
